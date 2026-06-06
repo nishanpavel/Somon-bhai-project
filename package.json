@@ -1,0 +1,15 @@
+{
+  "name": "biker-mesh-network",
+  "version": "1.0.0",
+  "description": "Offline-first Biker Mesh Network with WebRTC Intercom and Live Map",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate-certs": "node generate-certs.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "selfsigned": "^2.4.1"
+  }
+}
